@@ -11,7 +11,7 @@ notes.pop(1)
 print(notes)
 
 total = sum(notes)
-moyenne = total / len(notes)
+moyenne = int(total / len(notes))
 note_max = max(notes)
 note_min = min(notes)
 
