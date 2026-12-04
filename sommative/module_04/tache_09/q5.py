@@ -12,7 +12,7 @@ eleves = [
     {
         "nom": "Chloé",
         "niveau": 11,
-        "activites": ["théâtre", "musique", "arts plastiques", "photographie"
+        "activites": ["théâtre", "musique", "arts plastiques", "photographie"]
     },
     {
         "nom": "Noah",
@@ -23,19 +23,22 @@ eleves = [
 
 
 for eleve in eleves:
-  print(f"-{eleves(noms)}")
-
-for niveau == 12 in eleves:
-print(f"-{eleves(niveau)}")
-
-for activite in eleves:
-  print(f"-{eleves(activites)}")
+  print(f"-{eleve['nom']}")
 
 for eleve in eleves:
-  max_activites = max(activites, values.get("nom"))
-  print(max_activites)
+  if eleve["niveau"] == 12:
+    print(f"-{eleve['nom']}")
 
-if "robotique" in activites:
-  print(eleves.get("nom")
+for eleve in eleves:
+  print(f"-{eleve['activites']}")
 
-for nom in eleves:
+eleve_max_activites = eleves[0]
+for eleve in eleves:
+  if len(eleve["activites"]) > len(eleve_max_activites["activites"]):
+    eleve_max_activites = eleve
+
+print(eleve_max_activites["nom"], "a le plus d'activités avec", len(eleve_max_activites["activites"]))
+
+for eleve in eleves:
+  if "robotique" in eleve["activites"]:
+    print(f"-{eleve['nom']}")
