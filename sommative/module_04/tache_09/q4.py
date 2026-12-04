@@ -13,8 +13,7 @@ inventaire["stylos"] = 30
 del inventaire["gommes"]
 
 for produit, quantité in inventaire.items():
-  print(produit; quantité)
+  print(produit, quantité)
 
-for quantité in inventaire:
-  print(sum(quantité))
+print(sum(inventaire.values()))
 
