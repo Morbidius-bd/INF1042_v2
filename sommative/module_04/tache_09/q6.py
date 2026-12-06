@@ -18,20 +18,6 @@ print(jeux_uniques)
 plateformes_uniques  = {achats[2] for achat in achats}
 print(plateformes_uniques)
 
-total_depensé = sum(list(achats[3]))
-
-achats = [
-    ("Liam", "Galaxy Battle", "PC", 59.99),
-    ("Emma", "Speed Zone", "PlayStation", 49.99),
-    ("Liam", "Pixel Quest", "Switch", 39.99),
-    ("Noah", "Galaxy Battle", "PC", 59.99),
-    ("Emma", "Sky Builder", "PC", 29.99),
-    ("Olivia", "Speed Zone", "Xbox", 54.99),
-    ("Liam", "Sky Builder", "PC", 29.99),
-    ("Noah", "Pixel Quest", "Switch", 39.99)
-]
-
-
 total_depense = sum(prix for client, jeu, plateforme, prix in achats)
 print(f"4. Montant total dépensé : {total_depense:.2f} $")
 
