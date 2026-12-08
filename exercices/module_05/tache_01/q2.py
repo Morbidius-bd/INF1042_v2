@@ -8,23 +8,23 @@ class Forme:
     def perimetre(self):
         pass
 
-    def cercle(Forme):
+    class cercle(Forme):
       pass
 
-    def triangle(Forme):
+    class triangle(Forme):
       pass
 
-    def rectangle(Forme):
+    class rectangle(Forme):
       pass
 
-    def pentagone(Forme):
+    class pentagone(Forme):
       pass
 
-    def hexagone(Forme):
+    class hexagone(Forme):
       pass
 
-    def heptagone(Forme):
+    class heptagone(Forme):
       pass
 
-    def octagone(Forme):
+    class octagone(Forme):
       pass
