@@ -1,8 +1,5 @@
 import math
 
-import math
-
-
 class Forme:
     def __init__(self, longueur):
         self.longueur = longueur
@@ -31,15 +28,11 @@ class Triangle(Forme):
 
 
 class Rectangle(Forme):
-    def __init__(self, longueur, largeur):
-        super().__init__(longueur)
-        self.largeur = largeur
-
     def aire(self):
-        return self.longueur * self.largeur
+        return self.longueur**2
 
     def perimetre(self):
-        return 2 * (self.longueur + self.largeur)
+        return 2 * self.longueur 
 
 
 class Pentagone(Forme):
