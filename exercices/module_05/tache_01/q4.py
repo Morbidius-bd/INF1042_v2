@@ -70,7 +70,7 @@ class Octagone(Forme):
 formes = [
     Cercle(3),
     Triangle(4),
-    Rectangle(5, 2),
+    Rectangle(5),
     Pentagone(4),
     Hexagone(4),
     Heptagone(4),
