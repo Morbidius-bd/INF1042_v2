@@ -1,19 +1,15 @@
-note_1 = int(input("Entrez une note sur 100"))
-note_2 = int(input("Entres une note sur 100"))
-
 try:
-  new_note_1 = float(note_1)
-  new_note_2 = float(note_2)
+  note_1 = float(input("Entrez une note sur 100"))
+  note_2 = float(input("Entrez une note sur 100"))
 
-except ValueError:
-  print("Veuillez entrer des nombres entiers.")
+  if (note_1 < 0 or note_1 > 100) or (note_2 < 0 or note_2 > 100):
+    raise ValueError("Erreur : la note doit être entre 0 et 100.")
 
-if note_1 and note_2 < 0 or > 100:
-  raise ValueError("La note doit être un nombre entier")
-
+except ValueError as erreur:
+  print(Erreur)
 else:
-  moyenne = sum(note_1, note_2) / 2
-  print(moyenne)
+  moyenne = (note_1 + note_2) / 2
+  print(f"Moyenne : {moyenne:.2f}")
 
 finally:
   print("Fin du programme")
