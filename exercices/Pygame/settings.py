@@ -1,0 +1,9 @@
+WIDTH = 800
+HEIGHT = 600
+FPS = 60
+
+BACKGROUND_COLOR = (30, 30, 40)
+PLAYER_COLOR = (0, 200, 255)
+
+PLAYER_SIZE = 40
+PLAYER_SPEED = 5  # pixels par image en v1
