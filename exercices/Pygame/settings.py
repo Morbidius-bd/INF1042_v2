@@ -4,6 +4,11 @@ FPS = 60
 
 BACKGROUND_COLOR = (30, 30, 40)
 PLAYER_COLOR = (0, 200, 255)
+COIN_COLOR = (255, 215, 0)
+TEXT_COLOR = (240, 240, 240)
 
 PLAYER_SIZE = 40
-PLAYER_SPEED = 5  # pixels par image en v1
+PLAYER_SPEED = 260  # pixels per second
+
+COIN_SIZE = 24
+HUD_MARGIN = 16
